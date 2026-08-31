@@ -1,0 +1,6 @@
+interface:
+  display_name: "简明沟通"
+  short_description: "让分析、解释、进度说明和最终答复简明准确、少用黑话"
+  default_prompt: "Use $explain-clearly to answer in concise, plain Chinese while preserving necessary technical details."
+policy:
+  allow_implicit_invocation: true
